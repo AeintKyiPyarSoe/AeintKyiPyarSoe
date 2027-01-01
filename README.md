@@ -33,15 +33,15 @@ PyTorch, YOLO11, U-Net, OpenCV
 
 <br clear="all"><br>
 
-<a href="https://github.com/AeintKyiPyarSoe/ScamLens"><img align="left" width="420" src="img/scamlens.webp" alt="ScamLens marking the warning signs on a made-up payment alert"></a>
+<a href="https://github.com/AeintKyiPyarSoe/Tellbait"><img align="left" width="420" src="img/tellbait.webp" alt="Tellbait marking the warning signs on a made-up payment alert"></a>
 
-### ScamLens
+### Tellbait
 
 Drop in a suspicious screenshot and see which parts look like a scam, and why. In a small test I wrote, it caught 21 of 25 scams and left all 20 harmless messages alone.
 
 Python, FastAPI, OpenCV, ONNX
 
-**[Code and Windows app](https://github.com/AeintKyiPyarSoe/ScamLens)**
+**[Code and Windows app](https://github.com/AeintKyiPyarSoe/Tellbait)**
 
 <br clear="all"><br>
 
